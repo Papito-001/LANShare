@@ -1,0 +1,59 @@
+
+package com.lanshare.network;
+
+public enum MessageType {
+
+    // Authentication
+    LOGIN,
+    LOGOUT,
+
+    // User management
+    CREATE_USER,
+    GET_USERS,
+    UPDATE_USER,
+    RESET_PASSWORD,
+    SET_USER_STATUS,
+
+    // Classrooms
+    CREATE_CLASSROOM,
+    GET_CLASSROOMS,
+    JOIN_CLASSROOM,
+    GET_CLASSROOM_MEMBERS,
+    REMOVE_CLASSROOM_MEMBER,
+
+    // Sessions
+    CREATE_SESSION,
+    START_SESSION,
+    END_SESSION,
+    JOIN_SESSION,
+    GET_ACTIVE_SESSION,
+    GET_SESSIONS,
+
+    // Assignments
+    CREATE_ASSIGNMENT,
+    GET_ASSIGNMENTS,
+    UPDATE_ASSIGNMENT,
+    PUBLISH_ASSIGNMENT,
+    CLOSE_ASSIGNMENT,
+
+    // Submissions
+    SUBMIT_ASSIGNMENT,
+    GET_MY_SUBMISSIONS,
+    GET_ASSIGNMENT_SUBMISSIONS,
+    REVIEW_SUBMISSION,
+    DOWNLOAD_SUBMISSION,
+
+    // Classroom materials
+    UPLOAD_MATERIAL,
+    GET_CLASSROOM_MATERIALS,
+    GET_MATERIALS,
+    UPDATE_MATERIAL,
+    REMOVE_MATERIAL,
+    DELETE_MATERIAL,
+    DOWNLOAD_MATERIAL,
+
+    // General
+    PING,
+    SUCCESS,
+    ERROR
+}
